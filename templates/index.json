@@ -15,14 +15,14 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Your Favorite Universe, Delivered",
+            "heading": "Build a Setup You're Proud Of",
             "heading_size": "h1"
           }
         },
         "text": {
           "type": "text",
           "settings": {
-            "text": "Limited drops inspired by the anime and gaming worlds you live and breathe. New arrivals weekly.",
+            "text": "Premium peripherals, lighting and PC essentials, chosen for performance and reliability. New arrivals every week.",
             "text_style": "body"
           }
         },
@@ -90,14 +90,14 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Never Miss a Drop",
+            "heading": "Be First to See What's New",
             "heading_size": "h1"
           }
         },
         "paragraph": {
           "type": "paragraph",
           "settings": {
-            "text": "<p>Be first in line for new gacha releases, exclusive collabs, and drop alerts.</p>"
+            "text": "<p>Get early access to new peripherals, PC accessories and setup essentials, plus the occasional restock alert, delivered to your inbox.</p>"
           }
         },
         "email_form": {
