@@ -21,7 +21,7 @@
                     class="header__active-menu-item"
                   {% endif %}
                 >
-                  {{- link.title | escape -}}
+                  <a href="{{ link.url }}" style="color:inherit;text-decoration:inherit">{{- link.title | escape -}}</a>
                 </span>
                 {{- 'icon-caret.svg' | inline_asset_content -}}
               </summary>
